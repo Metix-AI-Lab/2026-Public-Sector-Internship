@@ -1,23 +1,19 @@
 # Public Sector & Government internships
 
-[All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [All internship fields](https://github.com/Metix-AI-Lab/2026-Internship)
+<a href="https://metix.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metix.ai/assets/img/metix-logo-white.png"><img src="https://metix.ai/assets/img/metix-logo.png" alt="Metix AI" width="150"></picture></a>
 
-**2026-12-11 UTC** · **7** postings in the last 7 days · 129/129 employer feeds refreshed.
+[All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [Browse this career stage](https://github.com/Metix-AI-Lab/2026-Internship) · [Selection rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md)
 
-United States and Canada. Employers identify these roles as internships, co-ops or student placements.
+**1 pick** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 3, one per employer.
 
-[Open the complete CSV (17 listed postings)](jobs.csv) · [Source coverage](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/coverage.md)
+US and Canada. Open the job title to apply directly with the employer.
 
-## Jobs posted 2026-12-05 to 2026-12-11
-
-| Company | Job title | Location | Work model | Date posted |
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Budget Office Assistant, Bureau of Budget Administration](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361931>) | Long Island City, NY, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityOfNewYork>) | [College Aide, Bureau of Immunization](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361846>) | Long Island City, NY, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityOfNewYork>) | [College Aide, Bureau of Veterinary and Pest Control Services](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361536>) | New York, NY, United States | Not stated | 2026-12-10 |
-| [City of Philadelphia](<https://careers.smartrecruiters.com/CityofPhiladelphia>) | [Mixed Income Housing Intern](<https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166484810>) | Philadelphia, PA, United States | Not stated | 2026-12-10 |
-| [↳](<https://careers.smartrecruiters.com/CityofPhiladelphia>) | [Planning and Development - Archival Intern](<https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166496125>) | Philadelphia, PA, United States | Not stated | 2026-12-10 |
-| [City of Philadelphia](<https://careers.smartrecruiters.com/CityofPhiladelphia>) | [H.O.M.E Optimization Intern](<https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166232267>) | Philadelphia, PA, United States | Not stated | 2026-12-09 |
-| [↳](<https://careers.smartrecruiters.com/CityofPhiladelphia>) | [Policy and Analysis Intern](<https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166230009>) | Philadelphia, PA, United States | Not stated | 2026-12-09 |
+| 2026-12-10 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Budget Office Assistant, Bureau of Budget Administration](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361931>) | Long Island City, NY, United States | Pay disclosed |
 
-[Metix AI](https://metix.ai/) · [Report a correction](https://github.com/Metix-AI-Lab/2026-Public-Sector-Internship/issues/new)
+[Download these picks as CSV](jobs.csv)
+
+[Report a correction](https://github.com/Metix-AI-Lab/2026-Public-Sector-Internship/issues/new)
+
+Curated by [Metix AI](https://metix.ai/).
