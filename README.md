@@ -4,13 +4,13 @@
 
 [All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [Browse this career stage](https://github.com/Metix-AI-Lab/2026-Internship) · [Selection rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md)
 
-**1 pick** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-10 to 2026-12-12 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
-| 2026-12-10 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Budget Office Assistant, Bureau of Budget Administration](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361931>) | Long Island City, NY, United States | Pay disclosed |
+| 2026-12-12 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [College Aide Student](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413531>) | New York City, NY, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 
